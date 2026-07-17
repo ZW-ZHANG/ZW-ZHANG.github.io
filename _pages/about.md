@@ -61,7 +61,7 @@ News
 
 Biography
 =====
-张子威，现任北京航空航天大学副教授，2021年于清华大学计算机系取得博士学位，研究方向为图机器学习与大模型结合，以及其在智能科学中的应用。主持国家自然科学基金重大计划培育项目、面上项目、青年基金、北京市青年重点项目等，在国际顶级会议和期刊发表论文60余篇，谷歌引用超过7000次。获国家自然科学二等奖、教育部自然科学一等奖，入选吴文俊青年科技奖、博士后创新人才支持计划、AI 2000学者榜单、全球前2%顶尖科学家榜单、百度AI华人新星百强榜单等。
+张子威，现任北京航空航天大学副教授，2021年于清华大学计算机系取得博士学位，研究方向为图机器学习与大模型结合，以及其在智能科学中的应用。主持国家自然科学基金重大研究计划培育项目、面上项目、青年基金、北京市自然科学基金青年重点项目等，在国际顶级会议和期刊发表论文60余篇，谷歌引用超过8000次。获国家自然科学二等奖、教育部自然科学一等奖，入选吴文俊青年科技奖、博士后创新人才支持计划、AI 2000学者榜单、全球前2%顶尖科学家榜单、百度AI华人新星百强榜单等。
 
 Ziwei Zhang is currently an associate professor at Beihang University. He received his B.S. from Mathematics and Physics and Ph.D. from the Department of Computer Science and Technology, Tsinghua University, in 2016 and 2021, respectively. His current research interests focus on the intersection between graph machine learning and LLMs, e.g., graph foundation model, Graph LLM, GraphRAG, Graph Agent, Graph-enhanced LLM reasoning, etc. He has published over 60 papers in prestigious conferences and journals, including ICML, NeurIPS, KDD, ICLR, CVPR, AAAI, IJCAI, TPAMI, and TKDE.
 
@@ -70,20 +70,23 @@ Publications
 
 2026
 ======
-* [W3] Tianyin Liao, Chunyu Hu, Yicheng Sui, Xingxuan Zhang, Peng Cui, Jianxin Li, **Ziwei Zhang**. TFMLinker: Universal Link Predictor by Graph In-Context Learning with Tabular Foundation Models. _ICML GFM workshop 2026_ [(Paper)](https://arxiv.org/abs/2602.08592)
+* [W3] Tianyin Liao, Chunyu Hu, Yicheng Sui, Xingxuan Zhang, Peng Cui, Jianxin Li, **Ziwei Zhang**<sup>#</sup>. TFMLinker: Universal Link Predictor by Graph In-Context Learning with Tabular Foundation Models. _ICML GFM workshop 2026. (<sup>#</sup>: co-corresponding author)__ [(Paper)](https://arxiv.org/abs/2602.08592)
+* [C47] <font color='red'> New! </font>DualG-MRAG: Decoupling Macro-Reasoning and Micro-Matching for Multimodal Retrieval-Augmented Generation. Jiacheng Tao, Qingyun Sun, Haonan Yuan, **Ziwei Zhang**, Jianxin Li.  _**ACM Multimedia**, 2026. (Full Paper, <font color='red'>CCF-A</font>)_ 
+* [C46] <font color='red'> New! </font>Zhongyu Xing, HanwenLuo, Maozu Guo, **Ziwei Zhang**, Quanming Yao, Wei Du, Jun Wang, Guoxian Yu. CEAgent-GSL: Code-level Evolutionary Agent for Interpretable Graph Structure Learning on Omics. _**KDD**, 2026. (Full Paper, AI4Science track, <font color='red'>CCF-A</font>)_ 
 * [C45] <font color='red'> New! </font>Haoyue Deng, Menghui Wang, Yunlong Zhou, **Ziwei Zhang**, Ran Zhang, Chunming Hu, Xiao Wang. Discriminative Mixture-of-Experts on Graphs with Reliable Expert Fusion. _**ICML**, 2026. (Full Paper, <font color='red'>CCF-A</font>)_ 
 * [C44] Yunxuan Fang, **Ziwei Zhang**, Xinhe Wang. When Adaptation Fails: A Gradient-Based Diagnosis of Collapsed Gating in Vision-Language Prompt Learning.  _**ICME**, 2026. (CCF-B)_
-* [C43] <font color='red'> New! </font>Yunan Wang, Jianxin Li, **Ziwei Zhang**<sup>#</sup>. Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models. _**ICLR**, 2026. (<sup>#</sup>: corresponding author)_ [(Paper)](https://openreview.net/forum?id=puocvrFZRl)
-* [C42] <font color='red'> New! </font>Yisen Gao, Jiaxin Bai, Tianshi Zheng, **Ziwei Zhang**, Qingyun Sun, Xingcheng Fu, Jianxin Li, Yangqiu Song. Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs. _**ICLR**, 2026._ [(Paper)](https://openreview.net/forum?id=oTgJg0M9kY)
+* [C43] <font color='red'> New! </font>Yunan Wang, Jianxin Li, **Ziwei Zhang**<sup>#</sup>. Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models. _**ICLR**, 2026. (<font color='red'>CCF-A</font>), <sup>#</sup>: corresponding author)_ [(Paper)](https://openreview.net/forum?id=puocvrFZRl)
+* [C42] <font color='red'> New! </font>Yisen Gao, Jiaxin Bai, Tianshi Zheng, **Ziwei Zhang**, Qingyun Sun, Xingcheng Fu, Jianxin Li, Yangqiu Song. Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs. _**ICLR**, 2026. <font color='red'>CCF-A</font>_ [(Paper)](https://openreview.net/forum?id=oTgJg0M9kY)
 * [C41] <font color='red'> New! </font>Tianyin Liao, Ge Lan, Rui Chen, Ran Zhang, Zhiming Chen, Xiao Wang, **Ziwei Zhang**<sup>#</sup>. Unifying Graph Out-of-Distribution Generalization and Detection through Spectral Contrastive Invariant learning. _**WWW**, 2026. (<font color='red'>CCF-A</font>, <sup>#</sup>: corresponding author)_
 * [C40] <font color='red'> New! </font>Chuanyue Yu, Kuo Zhao, Yuhan Li, Heng Chang, Mingjian Feng, Xiangzhe Jiang, Yufei Sun, Jia Li, Yuzhi Zhang, Jianxin Li, **Ziwei Zhang**<sup>#</sup>. GraphRAG-R1: Graph Retrieval-Augmented Generation with Process-Constrained Reinforcement Learning. _**WWW**, 2026. ( <font color='red'>CCF-A</font>, <sup>#</sup>: corresponding author)_ [(paper)](https://arxiv.org/abs/2507.23581)
 * [C39] <font color='red'> New! </font>Yuecen Wei, Zhiyu Zhuang, Yisen Gao, Xingcheng Fu, Qingyun Sun, **Ziwei Zhang**, Tianyu Wo, Chunming Hu. Towards Geometry-Consistent Federated Graph Learning. _**WWW**, 2026.(<font color='red'>CCF-A</font>)_
 * [C38] <font color='red'> New! </font> Tianyin Liao, **Ziwei Zhang**<sup>#</sup>, Yufei Sun, Chunyu Hu, Jianxin Li. Invariant Graph Transformer for Out-of-Distribution Generalization. _**KDD**, 2026. (Full Paper, <font color='red'>CCF-A</font>, <sup>#</sup>: corresponding author)_ [(paper)](https://arxiv.org/abs/2508.00304)
 * [C37] <font color='red'> New! </font> Chunyu Hu, Tianyin Liao, Yicheng Sui, Ran Zhang, Xiao Wang, **Ziwei Zhang**<sup>#</sup>. Invariant Conditional Molecular Generation under Distribution Shift. _**AAAI**, 2026. (Full Paper, oral, <font color='red'>CCF-A</font>, <sup>#</sup>: corresponding author)_ [(paper)](https://zw-zhang.github.io/files/2026_AAAI_ICMOL.pdf)
 * [C36] <font color='red'> New! </font> Jiayi Luo, Qingyun Sun, Lingjuan Lyu, **Ziwei Zhang**, Haonan Yuan, Xingcheng Fu, Jianxin Li. Towards Effective, Stealthy, and Persistent Backdoor Attacks Targeting Graph Foundation Models. _**AAAI**, 2026. (Full Paper, <font color='red'>CCF-A</font>)_ [(paper)](https://zw-zhang.github.io/files/2026_AAAI_GFMBA.pdf)
-* [J19] Xin Wang, Haoyang Li, Haibo Chen, **Ziwei Zhang**, Wenwu Zhu. Automated Graph Machine Learning. _ACM TKDD, 2026._
-* [J18] Xingcheng Fu, Qingyun Sun, **Ziwei Zhang**, Jianxin Li. Curvature-Aware Graph Foundation Models: A Manifold Geometric Perspective. _**FCS**, 2026._ 
-* [J17] 张子威，王啸，崔鹏，朱文武。图机器学习泛化性：回顾与展望. [(paper)](https://dl.ccf.org.cn/article/articleDetail.html?type=xhtx_thesis&_ack=1&id=7863678077847552)
+* [J20] Chunyu Hu, **Ziwei Zhang**<sup>#</sup>, Xin Wang, Tianyin Liao, Ziyi Yang, Yufei Sun, Wenwu Zhu. _**IEEE TMM**, 2026. (Full Paper, <font color='red'>CCF-A</font>, <sup>#</sup>: co-corresponding author)_
+* [J19] Xin Wang, Haoyang Li, Haibo Chen, **Ziwei Zhang**, Wenwu Zhu. Automated Graph Machine Learning. _**ACM TKDD**, 2026. (CCF-B)_
+* [J18] Xingcheng Fu, Qingyun Sun, **Ziwei Zhang**, Jianxin Li. Curvature-Aware Graph Foundation Models: A Manifold Geometric Perspective. _**FCS**, 2026. (CCF-B)_ 
+* [J17] 张子威，王啸，崔鹏，朱文武. 图机器学习泛化性：回顾与展望. _计算，2026._[(paper)](https://dl.ccf.org.cn/article/articleDetail.html?type=xhtx_thesis&_ack=1&id=7863678077847552)
 
 2025
 ======
@@ -161,14 +164,13 @@ Before 2020
 
 Preprints
 =====
-* Haonan Yuan, Qingyun Sun, Junhua Shi, Mingjun Liu, Jiaqi Yuan, Ziwei Zhang, Xingcheng Fu, Jianxin Li. Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG. _arXiv:2603.07179._ [(Paper)](https://arxiv.org/abs/2603.07179)
-* Chuanyue Yu, Jiahui Wang, Yuhan Li, Heng Chang, Ge Lan, Qingyun Sun, Jia Li, Jianxin Li, Ziwei Zhang. Unlocking the Potentials of Retrieval-Augmented Generation for Diffusion Language Models. _arXiv 2601.11342._ [(Paper)](https://arxiv.org/abs/2601.11342)
+* Chunyu Hu, Tianyin Liao, Ge Lan, Xingxuan Zhang, Jianxin Li, Peng Cui, **Ziwei Zhang**<sup>#</sup>. Surprisingly Simple and Effective Multi-Domain Graph Foundation Model through Graph-to-Table Alignment. [(Paper)](https://arxiv.org/abs/2607.11374)
+* Haonan Yuan, Qingyun Sun, Junhua Shi, Mingjun Liu, Jiaqi Yuan, **Ziwei Zhang**, Xingcheng Fu, Jianxin Li. Retrieving Minimal and Sufficient Reasoning Subgraphs with Graph Foundation Models for Path-aware GraphRAG. _arXiv:2603.07179._ [(Paper)](https://arxiv.org/abs/2603.07179)
+* Chuanyue Yu, Jiahui Wang, Yuhan Li, Heng Chang, Ge Lan, Qingyun Sun, Jia Li, Jianxin Li, **Ziwei Zhang**<sup>#</sup>. Unlocking the Potentials of Retrieval-Augmented Generation for Diffusion Language Models. _arXiv 2601.11342._ [(Paper)](https://arxiv.org/abs/2601.11342)
 * Zhibiao Wang, Yunlong Zhou, **Ziwei Zhang**, Mengmei Zhang, Shirui Pan, Chunming Hu, Xiao Wang. Adaptive Tokenization: On the Hop-Overpriority Problem in Tokenized Graph Learning Models. _arXiv 2505.15845_ [(paper)](https://arxiv.org/abs/2505.15845)
 * Yang Yao, Xin Wang, Zeyang Zhang, Yijian Qin, **Ziwei Zhang**, Xu Chu, Yuekui Yang, Wenwu Zhu, Hong Mei. Exploring the Potential of Large Language Models in Graph Generation. _arXiv 2403.14358_ [(Paper)](http://arxiv.org/abs/2403.14358)
 * Zeyang Zhang, Xin Wang, **Ziwei Zhang**, Haoyang Li, Wenwu Zhu. Out-of-Distribution Generalized Dynamic Graph Neural Network with Disentangled Intervention and Invariance Promotion. _arXiv 2311.14255_ [(Paper)](http://arxiv.org/abs/2311.14255)
 * Yijian Qin, Xin Wang, **Ziwei Zhang**, Wenwu Zhu. Disentangled Representation Learning with Large Language Models for Text-Attributed Graphs. _arXiv 2310.18152_ [(Paper)](http://arxiv.org/abs/2310.18152)
-* Xin Wang\*, **Ziwei Zhang**\*, Wenwu Zhu. Automated Graph Machine Learning: Approaches, Libraries and Directions.  _arXiv:2201.01288. (\*: equal contribution)_ [(Paper)](https://arxiv.org/abs/2201.01288)
-
 
 Talks
 =====
@@ -231,17 +233,19 @@ Media Coverage
 
 Supervision
 =====
-Note: In the following, I only count **the papers that I co-authored** (i.e., students may have additional papers) and only count **first authorships** (i.e., if multiple students co-author a paper, it is counted only once).
+Note: In the following, I only count **the papers that I co-authored** (i.e., students usually have many more papers) and only count **first authorships** (i.e., if multiple students co-author a paper, it is counted only once).
 
 I am fortunate to have supervised/collaborated with the following students in Beihang University (incomplete): 
 
 | Name| Degree | Grad Year | Coauthor| Next Position |
 |-----|-----|-----|-----|-----|
-| J. Yuan  | Ph.D. | 2030(expected) | In submission	  | - |
+| W. Xiao  | Ph.D. | 2031(expected) | In submission   | - |
 | J. Luo   | Ph.D. | 2029(expected) | AAAI 			      | - |
 | Y. Wei   | Ph.D. | 2027(expected) | WWW			        | - |
 | H. Yuan  | Ph.D. | 2026           | NeurIPS 		    | Postdoc at Tsinghua |
-| X. You   | M.S.  | 2028(expected) | - 			        | - |
+| Z. Li    | M.S.  | 2029(expected) | -               | - |
+| Z. Zhu   | M.S.  | 2029(expected) | -               | - |
+| X. You   | M.S.  | 2028(expected) | In submission 	| - |
 | Z. Guo   | M.S.  | 2027(expected) | NeurIPS 		    | - |
 | Y. Gao   | B.S.  | 2025 			| ICLR			          | Master at HKUST |
 | Y. Wang  | B.S.  | 2025 			| ICLR	  		        | Master at Peking University|
@@ -269,7 +273,8 @@ I am also fortunate to have supervised/collaborated with the following students 
 
 | Name| Degree | Grad Year | Coauthor | Next Position |
 |-----|-----|-----|-----|-----|
+| H. Wang | Ph.D. | 2030(expected) | -            | - |
 | C. Yu   | Ph.D. | 2029(expected) | WWW      		| - |
 | T. Liao | Ph.D. | 2028(expected) | KDD, WWW 		| - |
-| X. Yue  | Ph.D. | 2028(expected) | In submission  | - |
-| C. Hu   | Ph.D. | 2027(expected) | AAAI     		| - |
+| X. Yue  | Ph.D. | 2028(expected) | In submission| - |
+| C. Hu   | Ph.D. | 2027(expected) | AAAI, TMM    | - |
