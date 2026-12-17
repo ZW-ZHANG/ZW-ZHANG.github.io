@@ -65,9 +65,9 @@ News
 
 Biography
 =====
-张子威，现任北京航空航天大学副教授，2021年于清华大学计算机系取得博士学位，研究方向为图机器学习与大模型结合，以及其在智能科学中的应用。主持国家自然科学基金重大研究计划培育项目、面上项目、青年基金、新一代人工智能国家科技重大专项课题、北京市自然科学基金青年重点项目等，在国际顶级会议和期刊发表论文60余篇，谷歌引用超过8000次。获国家自然科学二等奖、教育部自然科学一等奖、中国电子学会科技进步一等奖，入选吴文俊青年科技奖、博士后创新人才支持计划、AI 2000学者榜单、全球前2%顶尖科学家榜单、百度AI华人新星百强榜单等。
+张子威，现任北京航空航天大学副教授，2021年于清华大学计算机系取得博士学位，研究方向为图机器学习与大模型结合，以及其在智能科学中的应用。主持国家自然科学基金重大研究计划培育项目、面上项目、青年基金、新一代人工智能国家科技重大专项课题、北京市自然科学基金青年重点项目等，在国际顶级会议和期刊发表论文80余篇，谷歌引用超过8000次。获国家自然科学二等奖、教育部自然科学一等奖、中国电子学会科技进步一等奖，入选吴文俊青年科技奖、博士后创新人才支持计划、AI 2000学者榜单、全球前2%顶尖科学家榜单、百度AI华人新星百强榜单等。
 
-Ziwei Zhang is currently an associate professor at Beihang University. He received his B.S. from Mathematics and Physics and Ph.D. from the Department of Computer Science and Technology, Tsinghua University, in 2016 and 2021, respectively. His current research interests focus on the intersection between graph machine learning and LLMs, e.g., graph foundation model, Graph LLM, GraphRAG, Graph Agent, Graph-enhanced LLM reasoning, etc. He has published over 60 papers in prestigious conferences and journals, including ICML, NeurIPS, KDD, ICLR, CVPR, AAAI, IJCAI, TPAMI, and TKDE.
+Ziwei Zhang is currently an associate professor at Beihang University. He received his B.S. from Mathematics and Physics and Ph.D. from the Department of Computer Science and Technology, Tsinghua University, in 2016 and 2021, respectively. His current research interests focus on the intersection between graph machine learning and LLMs, e.g., graph foundation model, Graph LLM, GraphRAG, Graph Agent, Graph-enhanced LLM reasoning, etc. He has published over 80 papers in prestigious conferences and journals, including ICML, NeurIPS, KDD, ICLR, CVPR, AAAI, IJCAI, TPAMI, and TKDE.
 
 Publications
 =====
@@ -102,7 +102,7 @@ Publications
 * [J20] Chunyu Hu, **Ziwei Zhang**<sup>#</sup>, Xin Wang, Tianyin Liao, Ziyi Yang, Yufei Sun, Wenwu Zhu. Enhancing Image Deblurring through Diffusion in Low-Frequency Latent Space. _**IEEE TMM**, 2026. (Full Paper, <font color='red'>CCF-A</font>, <sup>#</sup>: co-corresponding author)_
 * [J19] Xin Wang, Haoyang Li, Haibo Chen, **Ziwei Zhang**, Wenwu Zhu. Automated Graph Machine Learning. _**ACM TKDD**, 2026. (CCF-B)_
 * [J18] Xingcheng Fu, Qingyun Sun, **Ziwei Zhang**, Jianxin Li. Curvature-Aware Graph Foundation Models: A Manifold Geometric Perspective. _**FCS**, 2026. (CCF-B)_ 
-* [J17] 张子威，王啸，崔鹏，朱文武. 图机器学习泛化性：回顾与展望. _计算，2026._[(paper)](https://dl.ccf.org.cn/article/articleDetail.html?type=xhtx_thesis&_ack=1&id=7863678077847552)
+* [J17] **张子威**，王啸，崔鹏，朱文武. 图机器学习泛化性：回顾与展望. _**计算**，2026._[(paper)](https://dl.ccf.org.cn/article/articleDetail.html?type=xhtx_thesis&_ack=1&id=7863678077847552)
 
 2025
 ======
@@ -216,7 +216,7 @@ Professional Activities
 =====
 VALSE (Vision And Learning SEminar) EACC (Executive Area Chairs Committee), CCF Expert Committee on Big Data, CCF AI Graph Task Group member, CCF Senior Member
 
-AC/SPC: NeurIPS 2025, ICLR 2026-2027, KDD 2026-2027, IJCAI 2026-2027, AAAI 2027
+AC/SPC: NeurIPS 2025, ICLR 2026-2027, ICML 2027, KDD 2026-2027, IJCAI 2026-2027, AAAI 2027
 
 Conference Reviewer: NeurIPS 2020-2024, ICLR 2021-2025, KDD 2021-2026, ICML 2021-2026, AAAI 2021-2026, IJCAI 2021-2025, WWW 2022-2026, WSDM 2023-2026, LoG 2022-2025, CIKM 2019,2025
 
@@ -226,13 +226,14 @@ Journal Reviewer: Nature Computational Science, IEEE Trans. on Knowledge and Dat
 
 Awards
 =====
+* 2026    ACM Beijing Rising Star Award
 * 2025	  Outstanding Young Scientist Award of CAAI (吴文俊人工智能青年科技奖)
 * 2025    First Prize for Scientific and Technological Progress of Chinese Institute of Electronics (中国电子学会科技进步一等奖)
 * 2025    NAAI Outstanding Young Scientist Award
 * 2024    Top 2% Scientists by Stanford/Elsevier (2024-2025)
 * 2023    The second prize of the State Natural Science Award, P.R.CHINA (国家自然科学二等奖)
 * 2022    The first prize award of natural science research of Ministry of Education (教育部自然科学一等奖)
-* 2022    AI 2000 Most Influential Scholar (2022-2025)
+* 2022    AI 2000 Most Influential Scholar (2022-2026)
 <!--* 2022    Outstanding Doctoral Dissertation Honorable Mention of CAAI (吴文俊人工智能优秀博士学位论文提名)-->
 * 2022    China National Postdoctoral Program for Innovative Talents (博士后创新人才支持计划)
 <!--* 2021    Outstanding Doctoral Graduate in Tsinghua University (top 3 in the department) -->
@@ -289,11 +290,11 @@ While I was at Tsinghua University, I was fortunate to had collaborated with the
 | C. Niu   | B.S.  | 2020 | TKDE | Master at CMU  |
 
 &nbsp;   
-I am also fortunate to have supervised/collaborated with the following students from Nankai University: 
+I am also fortunate to collaborate with Nankai University and Zhongguancun Academy: 
 
-| Name| Degree | Grad Year | Coauthor | Next Position |
-|-----|-----|-----|-----|-----|
-| C. Yu   | Ph.D. | 2029(expected) | WWW      		 | - |
-| T. Liao | Ph.D. | 2028(expected) | KDD, WWW 		 | - |
-| X. Yue  | Ph.D. | 2028(expected) | AAAI, ICDM    | - |
-| C. Hu   | Ph.D. | 2027(expected) | KDD AAAI, TMM | - |
+| Name| Degree | Coauthor | 
+|-----|-----|-----|
+| C. Yu   | Ph.D. | WWW      		 | 
+| T. Liao | Ph.D. | KDD, WWW 		 | 
+| X. Yue  | Ph.D. | AAAI, ICDM   | 
+| C. Hu   | Ph.D. | KDD, AAAI, TMM | 
